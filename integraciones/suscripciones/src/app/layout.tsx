@@ -6,7 +6,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Next.js + Mercado Pago",
-  description: "Como integrar Mercado Pago en una aplicación Next.js - By Goncy",
+  description: "Como integrar Mercado Pago en una aplicación Next.js",
 };
 
 export default function RootLayout({children}: {children: React.ReactNode}) {

@@ -28,8 +28,8 @@ const api = {
           auto_recurring: {
             frequency: 1,
             frequency_type: "months",
-            transaction_amount: 100,
-            currency_id: "ARS",
+            transaction_amount: 1000,
+            currency_id: "CLP",
           },
           payer_email: email,
           status: "pending",
